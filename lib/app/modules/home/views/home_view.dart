@@ -17,22 +17,20 @@ class HomeView extends GetView<CardsController> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        backgroundColor: Colors.blueGrey[50],
-        appBar: AppBar(
-          backgroundColor: white,
-          shadowColor: Colors.transparent,
-          title: const Text('LOcards', style: TextStyle(color: dark_pink),),
-          titleSpacing: 25.0,
-          titleTextStyle: const TextStyle(
-              color: white,
-              fontSize: 25,
-              fontWeight: FontWeight.w700,
-              fontFamily: 'Silka'
-          ),
-        ),
+    backgroundColor: Colors.blueGrey[50],
+    appBar: AppBar(
+      backgroundColor: white,
+      shadowColor: Colors.transparent,
+      title: const Text('LOcards', style: TextStyle(color: dark_pink),),
+      titleSpacing: 25.0,
+      titleTextStyle: const TextStyle(
+          color: white,
+          fontSize: 25,
+          fontWeight: FontWeight.w700,
+          fontFamily: 'Silka',),),
 
-        body: Container(
-          decoration: const BoxDecoration(
+    body: Container(
+      decoration: const BoxDecoration(
               gradient:
               RadialGradient(
                 radius: 0.75,
