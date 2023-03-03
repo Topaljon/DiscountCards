@@ -1,0 +1,41 @@
+name: discount_cards
+version: 1.0.0+1
+publish_to: none
+description: A new Flutter project.
+environment: 
+  sdk: '>=2.18.6 <3.0.0'
+
+dependencies: 
+  cupertino_icons: ^1.0.5
+  get: 4.6.5
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  flutter: 
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: 2.0.1
+  build_runner: ^2.3.3
+  hive_generator: ^2.0.0
+  barcode_widget: ^2.0.3
+  flutter_barcode_scanner: ^2.0.0
+
+  flutter_test: 
+    sdk: flutter
+
+
+
+
+
+flutter: 
+  uses-material-design: true
+
+  assets:
+  - assets/google_fonts/
+
+  fonts:
+    - family: Silka
+      fonts:
+      - asset: assets/google_fonts/Silka-Regular.otf
+        weight: 700
