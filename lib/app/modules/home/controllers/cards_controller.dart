@@ -35,6 +35,9 @@ class CardsController extends GetxController {
       if (barCodeScan!='-1') {
         Get.snackbar("Barcode", "Barcose $barCodeScan", snackPosition: SnackPosition.BOTTOM, backgroundColor: Colors.grey, colorText: Colors.white);
       }
+      else{
+        Get.snackbar("Barcode", "Canceled");
+      }
     } on PlatformException {
       barCodeScan = 'Failed to get platform version.';
     }
